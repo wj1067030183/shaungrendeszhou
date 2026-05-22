@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>正在打开房间</title>
+  </head>
+  <body>
+    <script>
+      const match = location.pathname.match(/^(.*)\/r\/([A-Z0-9]+)$/i);
+      if (match) {
+        location.replace(`${location.origin}${match[1]}/${location.search}#/r/${match[2].toUpperCase()}`);
+      } else {
+        const parts = location.pathname.split('/').filter(Boolean);
+        const base = parts.length > 0 ? `/${parts[0]}` : '';
+        location.replace(`${location.origin}${base}/`);
+      }
+    </script>
+  </body>
+</html>

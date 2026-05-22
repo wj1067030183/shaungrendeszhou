@@ -1,0 +1,19 @@
+{
+  "name": "双人德州扑克",
+  "short_name": "德州扑克",
+  "description": "本地开房、链接邀请朋友加入的双人德州扑克网页应用。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08070e",
+  "theme_color": "#7b245c",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
